@@ -26,7 +26,7 @@ This project is a Python script for extracting and formatting sports betting inf
 
 ## Usage
 1. Place your images in the directory specified in the script (default:  
-   `C:\Users\menab\Desktop\new-extractor\images`).  
+   `bet-extractor\images`).  
 2. Run the script:
    ```bash
    python bet_extractor.py
